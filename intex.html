@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopHub</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#e3e6e6;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#131921;
+color:white;
+display:flex;
+align-items:center;
+padding:10px 20px;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+margin-right:20px;
+}
+
+.search-box{
+flex:1;
+display:flex;
+}
+
+.search-box input{
+width:100%;
+padding:10px;
+border:none;
+}
+
+.search-box button{
+background:#febd69;
+border:none;
+padding:10px 15px;
+cursor:pointer;
+}
+
+.nav-links{
+margin-left:20px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+margin-left:15px;
+font-size:14px;
+}
+
+/* CATEGORY BAR */
+
+.categories{
+background:#232f3e;
+padding:10px;
+}
+
+.categories a{
+color:white;
+text-decoration:none;
+margin-right:20px;
+font-size:14px;
+}
+
+/* HERO */
+
+.hero{
+background:url("https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da") center/cover;
+height:300px;
+}
+
+/* PRODUCT GRID */
+
+.container{
+padding:30px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:6px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+font-size:16px;
+}
+
+.price{
+color:#B12704;
+font-size:18px;
+margin:10px 0;
+}
+
+.btn{
+background:#ffd814;
+border:1px solid #fcd200;
+padding:8px 12px;
+cursor:pointer;
+border-radius:5px;
+}
+
+.btn:hover{
+background:#f7ca00;
+}
+
+/* FOOTER */
+
+footer{
+background:#131921;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+
+<div class="logo">ShopHub</div>
+
+<div class="search-box">
+<input type="text" placeholder="Search products">
+<button>Search</button>
+</div>
+
+<div class="nav-links">
+<a href="#">Account</a>
+<a href="#">Orders</a>
+<a href="#">Cart</a>
+</div>
+
+</div>
+
+<div class="categories">
+<a href="#">Electronics</a>
+<a href="#">Fashion</a>
+<a href="#">Mobiles</a>
+<a href="#">Home</a>
+<a href="#">Books</a>
+<a href="#">Appliances</a>
+</div>
+
+<div class="hero"></div>
+
+<div class="container">
+
+<h2>Best Deals</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+<h3>Smartphone</h3>
+<div class="price">₹19,999</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad">
+<h3>Wireless Headphones</h3>
+<div class="price">₹2,499</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+<h3>Smart Watch</h3>
+<div class="price">₹3,999</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8">
+<h3>Laptop</h3>
+<div class="price">₹59,999</div>
+<button class="btn">Add to Cart</button>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 ShopHub | Online Store
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
